@@ -1,0 +1,29 @@
+{
+  "name": "@fetch200/skills",
+  "version": "1.0.0",
+  "description": "Give AI agents access to structured web data with Fetch200.",
+  "keywords": [
+    "pi-package",
+    "agent-skills",
+    "apify",
+    "web-data",
+    "market-research"
+  ],
+  "author": "Fetch200",
+  "license": "MIT-0",
+  "homepage": "https://github.com/fetch200/skills",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fetch200/skills.git"
+  },
+  "files": [
+    "skills/",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
